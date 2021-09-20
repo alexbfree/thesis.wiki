@@ -1,6 +1,6 @@
 # Chapter 5: Task List
 
-- [ ] Rewrite intro paragraphs to match thesis convention
+- [X] Rewrite intro paragraphs to match thesis convention
 - [ ] Restructure and rewrite background so as to reference and build on lit review rather than duplicate anything.
 - [ ] Insert images for all figures (and tables)?
 - [ ] rewrite the context section so it feels less papery
@@ -15,4 +15,4 @@
 - [ ] rewrite Discussion 1 to make it less papery
 - [ ] rewrite Discussion 2 to make it less papery
 - [ ] rewrite Discussion 3 to make it less papery
-- [ ] rewrite Summation to make it more papery
+- [ ] rewrite Summation to make it more papery; specifically it needs to show how the insights advance the research questions.
