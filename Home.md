@@ -1,7 +1,7 @@
 # Chapter 5: Task List
 
 - [X] Rewrite intro paragraphs to match thesis convention
-- [ ] Restructure and rewrite background so as to reference and build on lit review rather than duplicate anything.
+- [X] Restructure and rewrite background so as to reference and build on lit review rather than duplicate anything.
 - [ ] Insert images for all figures (and tables)?
 - [ ] rewrite the context section so it feels less papery
 - [ ] rewrite the gdpr requests section so it feels less papery
