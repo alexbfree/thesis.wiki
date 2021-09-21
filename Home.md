@@ -2,7 +2,7 @@
 
 - [X] Rewrite intro paragraphs to match thesis convention
 - [X] Restructure and rewrite background so as to reference and build on lit review rather than duplicate anything.
-- [ ] Insert images for all figures (and tables)?
+- [X] Insert images for all figures (and tables)?
 - [X] rewrite the context section so it feels less papery
 - [ ] rewrite the gdpr requests section so it feels less papery
 - [ ] Add theme 1 subthemes table
