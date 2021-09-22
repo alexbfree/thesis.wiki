@@ -4,7 +4,7 @@
 - [X] Restructure and rewrite background so as to reference and build on lit review rather than duplicate anything.
 - [X] Insert images for all figures (and tables)?
 - [X] rewrite the context section so it feels less papery
-- [ ] rewrite the gdpr requests section so it feels less papery
+- [X] rewrite the gdpr requests section so it feels less papery
 - [ ] Add theme 1 subthemes table
 - [ ] Add theme 2 subthemes table
 - [ ] Add theme 3 subthemes table
