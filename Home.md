@@ -9,10 +9,11 @@
 - [X] Add theme 2 subthemes table
 - [X] Add theme 3 subthemes table
 - [X] rewrite Summation to make it more papery; specifically it needs to show how the insights advance the research questions.
-- [ ] rewrite Discussion 1 to make it less papery
-- [ ] rewrite Discussion 2 to make it less papery
-- [ ] rewrite Discussion 3 to make it less papery
+- [X] rewrite Discussion 1 to make it less papery
+- [X] rewrite Discussion 2 to make it less papery
+- [X] rewrite Discussion 3 to make it less papery
 - [ ] sort out all references throughout paper
+- [ ] remove all 'we' and 'our'
 - [ ] restructure findings to avoid duplications as a precursor to rewording.
 - [ ] rewrite findings 1 section to make it my own words
 - [ ] rewrite findings 2 section to make it my own words
