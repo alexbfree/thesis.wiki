@@ -5,14 +5,15 @@
 - [X] Insert images for all figures (and tables)?
 - [X] rewrite the context section so it feels less papery
 - [X] rewrite the gdpr requests section so it feels less papery
-- [ ] Add theme 1 subthemes table
-- [ ] Add theme 2 subthemes table
-- [ ] Add theme 3 subthemes table
+- [X] Add theme 1 subthemes table
+- [X] Add theme 2 subthemes table
+- [X] Add theme 3 subthemes table
+- [ ] rewrite Summation to make it more papery; specifically it needs to show how the insights advance the research questions.
 - [ ] sort out all references throughout paper
+- [ ] restructure findings to avoid duplications as a precursor to rewording.
 - [ ] rewrite findings 1 section to make it my own words
 - [ ] rewrite findings 2 section to make it my own words
 - [ ] rewrite findings 3 section to make it my own words
 - [ ] rewrite Discussion 1 to make it less papery
 - [ ] rewrite Discussion 2 to make it less papery
 - [ ] rewrite Discussion 3 to make it less papery
-- [ ] rewrite Summation to make it more papery; specifically it needs to show how the insights advance the research questions.
