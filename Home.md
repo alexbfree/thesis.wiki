@@ -13,7 +13,7 @@
 - [X] rewrite Discussion 2 to make it less papery
 - [X] rewrite Discussion 3 to make it less papery
 - [ ] sort out all references throughout paper
-- [ ] remove all 'we' and 'our'
+- [X] remove all 'we' and 'our'
 - [ ] restructure findings to avoid duplications as a precursor to rewording.
 - [ ] rewrite findings 1 section to make it my own words
 - [ ] rewrite findings 2 section to make it my own words
