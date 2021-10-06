@@ -14,7 +14,7 @@
 - [X] rewrite Discussion 3 to make it less papery
 - [X] remove all 'we' and 'our'
 - [X] restructure findings to avoid duplications as a precursor to rewording.
-- [ ] rewrite findings 1 section to make it my own words
+- [X] rewrite findings 1 section to make it my own words
 - [ ] rewrite findings 2 section to make it my own words
 - [ ] rewrite findings 3 section to make it my own words
 - [ ] de-anonymise table 11
