@@ -17,4 +17,5 @@
 - [ ] rewrite findings 1 section to make it my own words
 - [ ] rewrite findings 2 section to make it my own words
 - [ ] rewrite findings 3 section to make it my own words
+- [ ] de-anonymise table 11
 - [ ] sort out all references throughout paper
