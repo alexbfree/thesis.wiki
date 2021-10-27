@@ -15,7 +15,7 @@
 - [X] remove all 'we' and 'our'
 - [X] restructure findings to avoid duplications as a precursor to rewording.
 - [X] rewrite findings 1 section to make it my own words
-- [ ] rewrite findings 2 section to make it my own words
+- [X] rewrite findings 2 section to make it my own words
 - [ ] rewrite findings 3 section to make it my own words
 - [X] de-anonymise table 11
 - [ ] sort out all references throughout paper
