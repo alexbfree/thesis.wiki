@@ -18,5 +18,5 @@
 - [X] rewrite findings 2 section to make it my own words
 - [X] rewrite findings 3 section to make it my own words
 - [X] de-anonymise table 11
-- [ ] fix theme intro bit
-- [ ] sort out all references throughout paper
+- [X] fix theme intro bit
+- [X] sort out all references throughout paper
